@@ -42,11 +42,16 @@
 
 
 
-    <div class="protector bg_black bg_opacity_70">
-        <center class="protector-centrado bg_white p_20 rounded box_shadow_dark" id="sello">
-            <h3 class="font_paris m_0">Bienvenidos a la invitación de</h3>
-            <h3 class="font_paris m_0 fspx_30">Lizeth Marian </h3>
+    <div class="protector " style="background-image: url('bg.png');" >
+        
+        
+        <center class="protector-centrado" id="sello">
+            
+            <img src="sobre.png" class="wpx_300">
+
         </center>
+
+
     </div>
 
 
@@ -70,12 +75,16 @@
 
 
   
+            
+           <div class="pst_absolute hpx_150 w_100" style="top: 0%;          " id="play"></div>
 
+            
+            
 
       
-            <!--<div class="pst_absolute w_100" style="top: 10.8%">
+            <div class="pst_absolute w_100" style="top: 69.9%">
 
-                <center style="background-color: rgb(255 255 255 / 50%);">
+                <center>
                     <br>
 
 
@@ -91,11 +100,7 @@
             </div> 
             
             
-            
-           <div class="pst_absolute hpx_150 w_100" style="top: 19.7%;        " id="play"></div>-->
 
-            
-            
 
                 
             
@@ -111,7 +116,7 @@
                       </ul>
                     </div>
                 </div>
-            </div>
+            </div>-->
 
            
 
@@ -119,29 +124,154 @@
 
 
             
-            <a class="pst_absolute hpx_150 w_100" style="bottom: 48.3%;                    " 
-            href="https://maps.app.goo.gl/VF7YrykJrLKnu1WX8"  target="_blank"></a>
+            <a class="pst_absolute hpx_150 w_100" style="bottom: 14.4%;                  " 
+            href="https://maps.app.goo.gl/5HgoZ44B1siMMonm6"  target="_blank"></a>
 
 
             
-            <a class="pst_absolute hpx_150 w_100" style="bottom: 37.2%;                    " 
-            href="https://maps.app.goo.gl/MeUyW8FSbwNwhp6i7"  target="_blank"></a>
+            <a class="pst_absolute hpx_150 w_100" style="bottom: 7.3%;                    " 
+            href="https://maps.app.goo.gl/5k8o7ELQWGvMhRS38"  target="_blank"></a>
 
 
 
 
-            <a class="pst_absolute hpx_150 w_100" style="bottom: 5.3%;            " 
+            <!--<a class="pst_absolute hpx_150 w_100" style="bottom: 5.3%;            " 
             href="https://api.whatsapp.com/send?phone=+5218682596348&text=Hola%2C%20confirmo%20mi%20asistencia%20a%20tu%20evento"  target="_blank"></a>-->
        
 
 
 
         </div>
-      
+        
+        
         
 
 
+<!-- AQUI EL FORMUALRIO  --->
+<style>
+.rsvp-wrap{padding:20px 14px;background:url('bg2.png') repeat-y center top / 100% auto}
+.rsvp-card{max-width:420px;margin:0 auto;background:#ecdcdc;border:3px solid #c9908f;border-radius:18px;padding:28px 24px;font-family:Arial,sans-serif;color:#7a5560}
+.rsvp-card h2{font-size:28px;font-weight:400;margin:0 0 22px;line-height:1.3}
+.rsvp-card label.t{display:block;font-size:14px;margin:18px 0 8px}
+.rsvp-card input[type=text]{width:100%;height:44px;border:1.5px solid #c9908f;border-radius:10px;background:transparent;padding:0 12px;font-size:15px;color:#7a5560;outline:none}
+.rsvp-opt{display:block;width:100%;text-align:left;background:#dccaca;border:0;border-radius:8px;padding:12px;margin-bottom:8px;font-size:14px;color:#7a5560;cursor:pointer}
+.rsvp-row{display:flex;gap:8px}
+.rsvp-num{flex:1;background:#dccaca;border:0;border-radius:8px;padding:12px 0;font-size:14px;color:#7a5560;cursor:pointer}
+.rsvp-opt.active,.rsvp-num.active{background:#b97d7e;color:#fff}
+.rsvp-num:disabled{opacity:.35;cursor:not-allowed}
+.rsvp-send{width:100%;border:0;border-radius:30px;background:#b97d7e;color:#fff;font-size:16px;padding:14px;margin-top:18px;cursor:pointer}
+.rsvp-send:disabled{background:#d9b3b2;color:#c58f8f}
+.rsvp-note{font-size:10px;text-align:center;margin:12px 0 0}
+</style>
 
+<div class="rsvp-wrap">
+  <form class="rsvp-card" id="rsvpForm" novalidate>
+    <h2>Por favor contesta todo el formulario</h2>
+
+    <label class="t" for="rsvpNombre">Escribe tu nombre o nombre de familia que asiste:</label>
+    <input type="text" id="rsvpNombre" autocomplete="off">
+
+    <label class="t">¿Podrás asistir?</label>
+    <button type="button" class="rsvp-opt" data-asiste="Sí">Si, ahí estaremos</button>
+    <button type="button" class="rsvp-opt" data-asiste="No">No podré asistir</button>
+
+    <div id="rsvpPases">
+      <label class="t">Adultos que asisten según los pases asignados</label>
+      <div class="rsvp-row" id="rsvpAdultos">
+        <button type="button" class="rsvp-num" data-v="1">1</button>
+        <button type="button" class="rsvp-num" data-v="2">2</button>
+        <button type="button" class="rsvp-num" data-v="3">3</button>
+        <button type="button" class="rsvp-num" data-v="4">4</button>
+      </div>
+
+      <label class="t">Niños que asisten según los pases asignados</label>
+      <div class="rsvp-row" id="rsvpNinos">
+        <button type="button" class="rsvp-num" data-v="1">1</button>
+        <button type="button" class="rsvp-num" data-v="2">2</button>
+        <button type="button" class="rsvp-num" data-v="3">3</button>
+      </div>
+    </div>
+
+    <button type="submit" class="rsvp-send" id="rsvpEnviar" disabled>Enviar Respuestas</button>
+  </form>
+</div>
+
+<script>
+(function () {
+    var MAX_PASES = 4; // adultos + niños
+    var WA_PHONE = '5218682596348';
+    var st = { asiste: null, adultos: 0, ninos: 0 };
+
+    var nombre = document.getElementById('rsvpNombre');
+    var pases = document.getElementById('rsvpPases');
+    var btnEnviar = document.getElementById('rsvpEnviar');
+    var adultosBtns = document.querySelectorAll('#rsvpAdultos .rsvp-num');
+    var ninosBtns = document.querySelectorAll('#rsvpNinos .rsvp-num');
+
+    function render() {
+        document.querySelectorAll('.rsvp-opt').forEach(function (b) {
+            b.classList.toggle('active', b.dataset.asiste === st.asiste);
+        });
+        pases.style.display = st.asiste === 'No' ? 'none' : '';
+
+        adultosBtns.forEach(function (b) {
+            var v = +b.dataset.v;
+            b.classList.toggle('active', v === st.adultos);
+            b.disabled = v + st.ninos > MAX_PASES;
+        });
+        ninosBtns.forEach(function (b) {
+            var v = +b.dataset.v;
+            b.classList.toggle('active', v === st.ninos);
+            b.disabled = v + st.adultos > MAX_PASES;
+        });
+
+        var ok = nombre.value.trim() && st.asiste &&
+                 (st.asiste === 'No' || st.adultos > 0);
+        btnEnviar.disabled = !ok;
+    }
+
+    document.querySelectorAll('.rsvp-opt').forEach(function (b) {
+        b.addEventListener('click', function () {
+            st.asiste = b.dataset.asiste;
+            if (st.asiste === 'No') { st.adultos = 0; st.ninos = 0; }
+            render();
+        });
+    });
+
+    adultosBtns.forEach(function (b) {
+        b.addEventListener('click', function () { st.adultos = +b.dataset.v; render(); });
+    });
+
+    // click de nuevo en un niño seleccionado lo deselecciona (0 niños)
+    ninosBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+            st.ninos = (st.ninos === +b.dataset.v) ? 0 : +b.dataset.v;
+            render();
+        });
+    });
+
+    nombre.addEventListener('input', render);
+
+    document.getElementById('rsvpForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (btnEnviar.disabled) return;
+
+        var msg = st.asiste === 'Sí'
+            ? 'Hola, confirmo mi asistencia a tu evento.\n' +
+              'Nombre: ' + nombre.value.trim() + '\n' +
+              'Adultos: ' + st.adultos + '\n' +
+              'Niños: ' + st.ninos + '\n' +
+              'Total de pases: ' + (st.adultos + st.ninos)
+            : 'Hola, lamentablemente no podré asistir a tu evento.\n' +
+              'Nombre: ' + nombre.value.trim();
+
+        window.open('https://api.whatsapp.com/send?phone=' + WA_PHONE +
+                    '&text=' + encodeURIComponent(msg), '_blank');
+    });
+
+    render();
+})();
+</script>
 
 
 
@@ -206,8 +336,8 @@ audio.volume = 0.5;
 
 
 
-/*
-var targetDate = new Date("Dec 26, 2026 20:00:00").getTime();
+
+var targetDate = new Date("Dec 30, 2026 20:00:00").getTime();
 var countdownTimer = countdown(
     targetDate,
     function(ts) {
@@ -234,7 +364,7 @@ var countdownTimer = countdown(
     },
     countdown.DAYS | countdown.HOURS | countdown.MINUTES | countdown.SECONDS
 );
-*/
+
 
 
 
@@ -291,7 +421,7 @@ $('.flexslider').flexslider({
 
 document.getElementById("sello").addEventListener("click", function() {
 
-    //audio.play();
+    audio.play();
 
     $('body').css('overflow-y', 'auto');
     document.querySelector(".protector").style.display = "none";
@@ -299,13 +429,13 @@ document.getElementById("sello").addEventListener("click", function() {
     $('#sound').find('img').attr('src', 'sound.svg');
     muted = !muted;
 
-    //$(window).scrollTop(0);
+    $(window).scrollTop(0);
 
 
 });
 
 
-//$(window).scrollTop(0);
+$(window).scrollTop(0);
 
 
 
